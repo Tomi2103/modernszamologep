@@ -23,3 +23,7 @@ Egy letisztult, böngészőben futó számológép HTML, CSS és JavaScript alap
 ## Használat
 
 Nyisd meg az `index.html` fájlt bármelyik böngészőben, és már használhatod is egérrel vagy billentyűzettel.
+
+## Előnézet
+
+![Számológép előnézet](szamologepelonezet.png)
