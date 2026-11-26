@@ -35,3 +35,15 @@ Az alábbi kép egy előnézet a weboldal kinézetéről.
 Molnár Tamás
 <br>
 Bilibok Bence
+
+## Munkanapló
+
+HTML és CSS alapok: Molnár Tamás
+<br>
+HTML és CSS modernizálása: Bilibok Bence
+<br>
+JavaScript: Bilibok Bence
+<br>
+PPT: Bilibok Bence
+<br>
+GitHub Repo létrehozása: Molnár Tamás
