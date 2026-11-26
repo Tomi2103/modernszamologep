@@ -29,3 +29,8 @@ Nyisd meg az `index.html` fájlt bármelyik böngészőben, és már használhat
 Az alábbi kép egy előnézet a weboldal kinézetéről.
 
 ![Számológép előnézet](szamologepelonezet.png)
+
+## Kollaborátorok
+
+Molnár Tamás
+Bilibok Bence
