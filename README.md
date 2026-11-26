@@ -1,4 +1,4 @@
-# modernszamologep
+
 # Modern Számológép
 
 Egy letisztult, böngészőben futó számológép HTML, CSS és JavaScript alapokon.
@@ -33,4 +33,5 @@ Az alábbi kép egy előnézet a weboldal kinézetéről.
 ## Kollaborátorok
 
 Molnár Tamás
+<br>
 Bilibok Bence
