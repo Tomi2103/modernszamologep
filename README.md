@@ -26,4 +26,6 @@ Nyisd meg az `index.html` fájlt bármelyik böngészőben, és már használhat
 
 ## Előnézet
 
+Az alábbi kép egy előnézet a weboldal kinézetéről.
+
 ![Számológép előnézet](szamologepelonezet.png)
